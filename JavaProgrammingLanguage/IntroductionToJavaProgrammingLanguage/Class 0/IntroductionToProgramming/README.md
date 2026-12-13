@@ -10,7 +10,7 @@
 
   - **Data** <span style="display: inline-block" align="justify">Refers To Different Data Items , Or Inputs From The User Of Your Own Java Computer Programming Codes Like Rectangle Length , And Rectangle Width...</span>
 
-  - **Processing** <span align="justify">Refers To Different Operations , Methods , Or Functions On Data (Data Items , Or Inputs) That Gets From The User Of Your Own Java Computer Programming Codes Like Multiply The Rectangle Length By The Rectangle Width To Display The Rectangle Area...</span>
+  - **Processing** <span style="display: inline-block; color: red;" align="justify">Refers To Different Operations , Methods , Or Functions On Data (Data Items , Or Inputs) That Gets From The User Of Your Own Java Computer Programming Codes Like Multiply The Rectangle Length By The Rectangle Width To Display The Rectangle Area...</span>
 
   - **Output** <span align="justify">Refers To Different Information , Or Result From Your Own Java Computer Programming Codes For Different Users Like The Result Of The Area Of The Rectangle...</span>
 
