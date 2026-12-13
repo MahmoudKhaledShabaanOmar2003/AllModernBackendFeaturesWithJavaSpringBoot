@@ -1,4 +1,4 @@
-# Introduction To The Java Programming Language:
+# The Java Programming Language:
 
 <p align="justify">Welcome to the Introduction to Programming with Java repository! This project is designed to provide a solid foundation in programming using the Java programming language. It covers fundamental programming concepts, core Java features, and essential problem-solving techniques to help beginners develop their programming skills.</p>
 
