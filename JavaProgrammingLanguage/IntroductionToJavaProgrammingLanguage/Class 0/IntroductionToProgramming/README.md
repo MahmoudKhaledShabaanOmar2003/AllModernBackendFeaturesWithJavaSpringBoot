@@ -8,4 +8,9 @@
   <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernBackendFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class%200/IntroductionToProgramming/IntroductionToProgrammingImages/InputsProcessingOutputs.png" width="400" />
 </div>
 
-- **Data** <p align="justify"> Refers To Different Data Items , Or Inputs From The User Of Your Own Java Computer Programming Codes...</p>
+  - **Data** <span align="justify">Refers To Different Data Items , Or Inputs From The User Of Your Own Java Computer Programming Codes Like Rectangle Length , And Rectangle Width...</span>
+
+  - **Processing** <span align="justify">Refers To Different Operations , Methods , Or Functions On Data (Data Items , Or Inputs) That Gets From The User Of Your Own Java Computer Programming Codes Like Multiply The Rectangle Length By The Rectangle Width To Display The Rectangle Area...</span>
+
+  - **Output** <span align="justify">Refers To Different Information , Or Result From Your Own Java Computer Programming Codes For Different Users Like The Result Of The Area Of The Rectangle...</span>
+
