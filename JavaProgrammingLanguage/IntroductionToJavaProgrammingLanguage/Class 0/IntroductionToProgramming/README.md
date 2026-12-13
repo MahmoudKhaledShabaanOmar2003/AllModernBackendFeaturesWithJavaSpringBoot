@@ -2,7 +2,7 @@
 
 ### 00.1)**What Is The Programming , Or Program Development Life Cycle?
 
-- **Programming , Or Program Development Life Cycle (PDLC)** <span align="justify">Refers To A Process Of The Problem Solving...</span>
+- **Programming , Or Program Development Life Cycle (PDLC)** <span align="justify">Refers To A Process Of The Problem Solving... Not Meaning Write Codes About Your Own Java Computer Programming Codes...</span>
 
 <div align="center">
   <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernBackendFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class%200/IntroductionToProgramming/IntroductionToProgrammingImages/InputsProcessingOutputs.png" width="400" />
@@ -57,6 +57,6 @@
 
 > [!Tip]
 > <p align="justify">To Sum Up Think About Solving The Problem To Give The Algorithm , And Finally Writing Codes...</p>
-> <div align="center">
+<div align="center">
   <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernBackendFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class%200/IntroductionToProgramming/IntroductionToProgrammingImages/ToSumIt'sUp.png" width="400" />
 </div>
