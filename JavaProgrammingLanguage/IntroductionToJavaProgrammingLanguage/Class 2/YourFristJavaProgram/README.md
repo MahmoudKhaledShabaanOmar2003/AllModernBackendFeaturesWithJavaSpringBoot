@@ -68,9 +68,9 @@
   </tr>
 </table>
 
-  - <p align="justify">02.3.6)**Run , Or Execute The ByteCode File Of The Source Codes Of Your Own Java Computer Programming Codes...</p>
+  - <p align="justify"><strong>02.3.6)**Run , Or Execute The ByteCode File Of The Source Codes Of Your Own Java Computer Programming Codes...</strong></p>
 
-  - <p align="justify">02.3.7)**Displaying The Result Of Your Own Java Computer Programming Codes...</p>
+  - <p align="justify"><strong>02.3.7)**Displaying The Result Of Your Own Java Computer Programming Codes...</strong></p>
 
 <table align="center">
   <tr>
@@ -82,3 +82,31 @@
     </td>
   </tr>
 </table>
+
+--------------------------------------------------------------------------------------------
+
+##### 02.4)**What Is Different Errors In The Java Programming Language?
+
+  - <p align="justify"><strong>02.4.1)**Syntax Error: It Detected By The Compiler While Executing , Or Running The Source Codes Of Your Own Java Computer Programming Codes Like:</strong></p>
+
+    - <p align="justify"><strong>02.4.1.1)**If You Forget To Put Semicolon (;) At The End Of Any Java Programming Line..</strong></p>
+   
+      <table align="center">
+        <tr>
+          <td>
+            <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernBackendFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class%202/YourFristJavaProgram/YourFristJavaProgramImages/SyntaxError1.png" width="400" />
+          </td>
+        </tr>
+      </table>
+   
+    - <p align="justify"><strong>02.4.1.2)**If You Use System Package By Using: system With The Frist Letter As A Small Letter , But The Frist Letter Of The System Package Must Be A Capital Letter...</strong></p>
+
+   <table align="center">
+     <tr>
+       <td>
+         <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernBackendFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class%202/YourFristJavaProgram/YourFristJavaProgramImages/SyntaxError2.png" width="400" />
+       </td>
+     </tr>
+   </table>
+
+  - <p align="justify"></p>
