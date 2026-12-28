@@ -25,7 +25,7 @@
 <table align="center">
   <tr>
     <td>
-      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernBackendFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class%202/YourFristJavaProgram/YourFristJavaProgramImages/MainClassMainMethod.png" width="500" />
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernBackendFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class%202/YourFristJavaProgram/YourFristJavaProgramImages/MainMethod.png" width="500" />
     </td>
   </tr>
 </table>
