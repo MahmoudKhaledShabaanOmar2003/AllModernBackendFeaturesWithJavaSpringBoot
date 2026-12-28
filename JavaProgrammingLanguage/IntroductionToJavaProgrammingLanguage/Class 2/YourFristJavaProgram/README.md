@@ -12,5 +12,23 @@
 
   - <p align="justify"><strong>02.1.3)**Any Java Computer Programming Codes Must Be Inside Class...</strong></p>
 
+----------------------------------------------------------------------------------------------
+
 ##### 02.2)**What Is The Main Method In The JAVA Programming Language?
+
+  - <p align="justify"><strong>02.2.1)**Main Method In The Your Own Java Computer Programming Codes Is The Entry Point , Or Starting Point That Any Text Editors (IDEs) Like NetBeans , IteliJ , Or ETC Starts Running , Or Executing Your Own Java Computer Programming Codes From This Point... Like public static void main(String[] args){}...</strong></p>
+
+  - <p align="justify"><strong>02.2.2)**Any Java Computer Programming Codes Must Contain Only One Main Method... Like public static void main(String[] args){}</strong></p>
+
+------------------------------------------------------------------------------------------------
+
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernBackendFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class%202/YourFristJavaProgram/YourFristJavaProgramImages/MainClassMainMethod.png" width="500" />
+    </td>
+  </tr>
+</table>
+
+--------------------------------------------------------------------------------------------------
 
