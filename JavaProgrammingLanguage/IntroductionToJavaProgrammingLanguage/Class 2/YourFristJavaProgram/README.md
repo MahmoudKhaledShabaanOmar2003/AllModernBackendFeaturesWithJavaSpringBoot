@@ -109,4 +109,34 @@
      </tr>
    </table>
 
-  - <p align="justify"></p>
+  - <p align="justify"><strong>02.4.2)**Logical Error: It Produces Incorrect Result Of Your Own Java Computer Programming Codes...</strong></p>
+
+    - <p align="justify"><strong>02.4.2.1)**If You Divide The Frist Number Is = 4 By The Second Number Is = 3 , Then The Result Of The Frist Number / Second Number = 4 / 3 Is = 1 , Because The Two Number Is Two Integer Numbers , But The Correct Result Is = 1.3333333...</strong></p>
+   
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernBackendFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class%202/YourFristJavaProgram/YourFristJavaProgramImages/LogicalError1.png" width="400" />
+    </td>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernBackendFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class%202/YourFristJavaProgram/YourFristJavaProgramImages/LogicalErrorOutput.png" width="400" />
+    </td>
+  </tr>
+</table>
+
+  - <p align="justify">02.4.3)**Runtime Error: It Causes Your Own Java Computer Programming Codes To Abort...</p>
+
+    - <p align="justify">02.4.3.1)**Divide The Number By Zero In Your Own Java Computer Programming Codes Abort Your Own Program , Because The Result Is Infinite...</p>
+   
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernBackendFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class%202/YourFristJavaProgram/YourFristJavaProgramImages/RunTimeError1.png" width="400" />
+    </td>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernBackendFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class%202/YourFristJavaProgram/YourFristJavaProgramImages/RunTimeError2.png" width="400" />
+    </td>
+  </tr>
+</table>
+
+-----------------------------------------------------------------------------------
