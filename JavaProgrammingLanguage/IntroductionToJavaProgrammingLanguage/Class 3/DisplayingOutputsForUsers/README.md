@@ -28,3 +28,16 @@
 > <p align="justify"><strong>1)**Any JAVA Printing Line Must End With Semicolon (;) To Know Any IDEs (Text Editors) Like InteliJ , NetaBeans , Or ETC  That It Is The Ending Of This Line...</strong></p>
 > <p align="justify"><strong>2)**Any String Message In Any JAVA Printing Method Must Be Inside A Double Quotations , Or Single Quotations...</strong></p>
 
+<table align="justify">
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernBackendFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class%203/DisplayingOutputsForUsers/3-DisplayingDifferentOutputsForUsersImages/DisplayingDifferentOutputsForUsers1%20(1).png" width="400" />
+    </td>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernBackendFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class%203/DisplayingOutputsForUsers/3-DisplayingDifferentOutputsForUsersImages/DisplayingDifferentOutputsForUsers1%20(2).png" width="400" />
+    </td>
+  </tr>
+</table>
+
+------------------------------------------------------------------------------------------------------------
+
