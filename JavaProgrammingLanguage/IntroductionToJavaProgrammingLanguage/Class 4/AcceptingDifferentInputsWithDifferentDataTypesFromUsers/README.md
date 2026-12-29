@@ -44,7 +44,7 @@
 
         - <p align="justify"><strong>04.1.3.2.1)**You Must Declare The Variable With Name , And DataType Before They Use In Your Own Java Computer Programming Codes...</strong></p>
 
-      - <p align="center"><strong>04.1.3.2.1.1)**DataType Identifier; Like int fristNum; float secondNum;</strong></p>
+        - <p align="center"><strong>04.1.3.2.1)**DataType Identifier; Like int fristNum; float secondNum;</strong></p>
        
         - <p align="justify"><strong>04.1.3.2.3)**You Can Declare The Variable Without Giving An Initial Value For This Variable...</strong></p>
        
@@ -73,6 +73,11 @@
   </thead>
   <tbody>
     <tr>
+      <td colspan="4" align="center">
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernBackendFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class%204/AcceptingDifferentInputsWithDifferentDataTypesFromUsers/4-AcceptingInputsWithDifferentDataTypesFromTheUser/DifferentDataTypes.png" width="600" />
+      </td>
+    </tr>
+    <tr>
       <td>Int...</td>
       <td>Integer...</td>
       <td>Integer Numbers...</td>
@@ -96,6 +101,19 @@
       <td>It Takes Only One Value<br />Between Two Values<br />true If The Condition Is True<br />false If The Condition Is False...</td>
       <td>2 Bytes...</td>
     </tr>
-    
+    <tr>
+      <td>Double...</td>
+      <td>Double Numbers...</td>
+      <td>Double Precision<br />Floating Point Numbers...</td>
+      <td>8 Bytes...</td>
+    </tr>
+    <tr>
+      <td>Long Double...</td>
+      <td>Long Double Numbers...</td>
+      <td>Long Double Precision<br />Floating Point Numbers...</td>
+      <td>8 Bytes...</td>
+    </tr>
   </tbody>
 </table>
+
+-----------------------------------------------------------------------------------------------
