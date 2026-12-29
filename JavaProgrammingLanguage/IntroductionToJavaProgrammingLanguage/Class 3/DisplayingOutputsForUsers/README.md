@@ -101,5 +101,5 @@
 
 > [!Tip]
 > <p align="justify"><strong>**Any Text Editors (IDEs) Like NetaBeans , Eclipise , InteliJ , Or ETC Agneors Different Spaces In The Source Codes Of Your Own Java Computer Programming Codes...</strong></p>
-> <div align="center"><img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernBackendFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class%203/DisplayingOutputsForUsers/3-DisplayingDifferentOutputsForUsersImages/DisplayingOutputsWithSpaces%20(1).png" width="300" /></div>
-> <div align="center"><img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernBackendFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class%203/DisplayingOutputsForUsers/3-DisplayingDifferentOutputsForUsersImages/DisplayingOutputsWithSpaces%20(2).png" width="300" /></div>
+> <div align="center"><img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernBackendFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class%203/DisplayingOutputsForUsers/3-DisplayingDifferentOutputsForUsersImages/DisplayingOutputsWithSpaces%20(1).png" width="500" /></div>
+> <div align="center"><img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernBackendFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class%203/DisplayingOutputsForUsers/3-DisplayingDifferentOutputsForUsersImages/DisplayingOutputsWithSpaces%20(2).png" width="500" /></div>
