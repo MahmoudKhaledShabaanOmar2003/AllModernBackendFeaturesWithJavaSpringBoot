@@ -78,5 +78,24 @@
       <td>Integer Numbers...</td>
       <td>4 Bytes...</td>
     </tr>
+    <tr>
+      <td>Float...</td>
+      <td>Float Numbers...</td>
+      <td>Floating Point Numbers...</td>
+      <td>4 Bytes...</td>
+    </tr>
+    <tr>
+      <td>Char...</td>
+      <td>Characters...</td>
+      <td>Characters , Or Small<br />Integer Numbers...</td>
+      <td>2 Bytes...</td>
+    </tr>
+    <tr>
+      <td>Bool...</td>
+      <td>Boolean Values...</td>
+      <td>It Takes Only One Value<br />Between Two Values<br />true If The Condition Is True<br />false If The Condition Is False...</td>
+      <td>2 Bytes...</td>
+    </tr>
+    
   </tbody>
 </table>
