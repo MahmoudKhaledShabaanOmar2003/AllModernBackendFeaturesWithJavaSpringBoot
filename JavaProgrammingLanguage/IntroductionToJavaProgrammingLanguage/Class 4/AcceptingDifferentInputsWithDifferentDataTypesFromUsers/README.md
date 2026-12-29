@@ -44,11 +44,39 @@
 
         - <p align="justify"><strong>04.1.3.2.1)**You Must Declare The Variable With Name , And DataType Before They Use In Your Own Java Computer Programming Codes...</strong></p>
 
-          - <p align="center"><strong>04.1.3.2.1.1)**DataType Identifier; Like int fristNum; float secondNum;</strong></p>
+        - <p align="center"><strong>04.1.3.2.1.1)**DataType Identifier; Like int fristNum; float secondNum;</strong></p>
        
         - <p align="justify"><strong>04.1.3.2.3)**You Can Declare The Variable Without Giving An Initial Value For This Variable...</strong></p>
        
     - <p align="justify"><strong>04.1.3.3)**Variable Initlization: It Is The Process Of Initializing The Variable By DataType With Variable Name With The Initial Value...</strong></p>
    
-      - <p align="justify"></p>
- 
+      - <p align="justify"><strong>04.1.3.3.1)**You Must Not Initialize The Variable Before The Variable Declaration...</strong></p>
+
+        - <p align="justify"><strong>DataType Identifier (VariableName) = InitialValue;...</strong></p>
+       
+<div align="center">
+  <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernBackendFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class%204/AcceptingDifferentInputsWithDifferentDataTypesFromUsers/4-AcceptingInputsWithDifferentDataTypesFromTheUser/DeclarationAndIntilizationVariable.png" width="700" />
+</div>
+
+----------------------------------------------------------------------------------------------------------
+
+#### 04.2)**There Are Different Data Types Of The Variables In The Java Programming Language:
+
+<table align="center">
+  <thead>
+    <tr>
+      <th>Abreviation</th>
+      <th>Name</th>
+      <th>Description</th>
+      <th>Size</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Int...</td>
+      <td>Integer...</td>
+      <td>Integer Numbers...</td>
+      <td>4 Bytes...</td>
+    </tr>
+  </tbody>
+</table>
