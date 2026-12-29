@@ -65,6 +65,11 @@
 <table align="center">
   <thead>
     <tr>
+      <td colspan="4" align="center">
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernBackendFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class%204/AcceptingDifferentInputsWithDifferentDataTypesFromUsers/4-AcceptingInputsWithDifferentDataTypesFromTheUser/DifferentDataTypes.png" width="600" />
+      </td>
+    </tr>
+    <tr>
       <th>Abreviation</th>
       <th>Name</th>
       <th>Description</th>
@@ -72,11 +77,6 @@
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <td colspan="4" align="center">
-        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernBackendFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class%204/AcceptingDifferentInputsWithDifferentDataTypesFromUsers/4-AcceptingInputsWithDifferentDataTypesFromTheUser/DifferentDataTypes.png" width="600" />
-      </td>
-    </tr>
     <tr>
       <td>Int...</td>
       <td>Integer...</td>
