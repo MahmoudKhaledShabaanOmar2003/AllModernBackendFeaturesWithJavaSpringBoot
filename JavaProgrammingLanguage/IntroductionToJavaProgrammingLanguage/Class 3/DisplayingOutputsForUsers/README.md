@@ -41,3 +41,16 @@
 
 ------------------------------------------------------------------------------------------------------------
 
+##### 03.6)**What Is The Java Escape Character?
+
+  - <p align="justify"><strong>03.6.1)**JAVA Escape Character Refers To Different Ways Of Styling , Decorating , Or Formatting Your Own JAVA Computer Programming Codes...</strong></p>
+
+  - <p align="justify"><strong>03.6.2)**Different JAVA Escape Characters Is Also Called JAVA Escape Sequences...</strong></p>
+
+  - <p align="justify"><strong>03.6.3)**There Are Different Methods Of The Java Escape Characters Like: </strong></p>
+
+    - <p align="justify"><strong>03.6.3.1)**&quot;\n&quot; , Or &apos; New Line , It Positions The Screen Cursor To The Beginning Of The New Line...</strong></p>
+   
+    - <p align="justify"><strong>03.6.3.2)**&quot;\r&quot; Carriage Return , It Moves The Screen Cursor To The Beginning Of The Same Line , Not Advanced To The Next Line , Any Characters After The Carriage Return (\r) Overwrite Any Characters Previously...</strong></p>
+   
+    - 
