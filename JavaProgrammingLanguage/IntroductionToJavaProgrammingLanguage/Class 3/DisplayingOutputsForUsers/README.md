@@ -60,6 +60,8 @@
     - <p align="justify"><strong>03.6.3.5)**&quot;\"&quot; , Or &apos;\"&apos; Double Quotations , It Is Mainly Used To Make A Double Quotations In Your Own Java Programming Codes...</strong></p>
    
     - <p align="justify"><strong>03.6.3.6)**&quot;\'&quot; , Or &apos;\'&apos; Single Quotations , It Is Mainly Used To Print A Single Quotations In Your Own Java Computer Programming Codes...</strong></p>
+   
+    - <p align="justify"><strong>03.6.3.7)**&quot;\t&quot; , Or &apos;\t&apos; Horizontal Tab , It Moves The Screen Cursor To The Next Tab Stop In The Same Line...</strong></p>
 
 > [!Important]
 > <p align="justify">**Different Escape Characters , Or Escape Sequences Must Be Inside Double Quotations , Or Single Quotations To Know Different Text Editors (IDEs) Like NetBeans , InteliJ , Or ETC That It Is Not A Text , But It Is A Java Codes...</p>
