@@ -35,3 +35,19 @@
 </div>
 
 --------------------------------------------------------------------------------------------
+
+  - <p align="justify"><strong>04.1.3)**At The Third , Creating Different Variables With Different Data Types In Your Own Java Computer Programming Codes...</strong></p>
+
+    - <p align="justify"><strong>04.1.3.1)**Variable: It Is A Location In The Computer Memory Where Can Be Stored For Use By Your Own Java Computer Programming Codes...</strong></p>
+  
+      - <p align="justify"><strong>04.1.3.2)**Variable Declaration: It Refers To Declare The Variable With Variable Name With Any Data Type Like: int fristNumber;</strong></p>
+
+        - <p align="justify"><strong>04.1.3.2.1)**You Must Declare The Variable With Name , And DataType Before They Use In Your Own Java Computer Programming Codes...</strong></p>
+
+          - <p align="center"><strong>04.1.3.2.1.1)**DataType Identifier; Like int fristNum; float secondNum;</strong></p>
+       
+        - <p align="justify"><strong>04.1.3.2.3)**You Can Declare The Variable Without Giving An Initial Value For This Variable...</strong></p>
+       
+    - <p align="justify"><strong>04.1.3.3)**Variable Initlization: It Is The Process Of Initializing The Variable By DataType With Variable Name With The Initial Value...</strong></p>
+   
+      - <p align="justify"></p>
