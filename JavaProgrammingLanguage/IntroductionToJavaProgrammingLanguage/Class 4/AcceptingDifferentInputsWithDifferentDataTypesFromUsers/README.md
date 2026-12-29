@@ -44,7 +44,7 @@
 
         - <p align="justify"><strong>04.1.3.2.1)**You Must Declare The Variable With Name , And DataType Before They Use In Your Own Java Computer Programming Codes...</strong></p>
 
-        - <p align="center"><strong>04.1.3.2.1.1)**DataType Identifier; Like int fristNum; float secondNum;</strong></p>
+      - <p align="center"><strong>04.1.3.2.1.1)**DataType Identifier; Like int fristNum; float secondNum;</strong></p>
        
         - <p align="justify"><strong>04.1.3.2.3)**You Can Declare The Variable Without Giving An Initial Value For This Variable...</strong></p>
        
