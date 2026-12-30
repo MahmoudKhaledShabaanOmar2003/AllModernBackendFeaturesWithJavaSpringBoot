@@ -90,7 +90,7 @@
     <tr>
       <td>1+(2*(3+4))</td>
       <td>Step 1: <br />(3+4)=7</td>
-      <td>Equation Be: <br />1+(2*7)</td>
+      <td><small>Equation Be: <br />1+(2*7)</small></td>
       <td>Step 2: <br />(2*(7))=14</td>
       <td>Equation Be: <br />1+(14)</td>
       <td>Step 3: <br />1+14=15</td>
