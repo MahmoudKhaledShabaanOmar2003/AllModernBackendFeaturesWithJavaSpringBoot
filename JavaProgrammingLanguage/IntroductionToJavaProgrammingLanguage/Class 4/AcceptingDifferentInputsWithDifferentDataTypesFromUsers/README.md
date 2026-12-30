@@ -52,8 +52,18 @@
    
       - <p align="justify"><strong>04.1.3.3.1)**You Must Not Initialize The Variable Before The Variable Declaration...</strong></p>
 
-        - <p align="justify"><strong>DataType Identifier (VariableName) = InitialValue;...</strong></p>
-       
+        <!-- - <p align="justify"><strong>DataType Identifier (VariableName) = InitialValue;...</strong></p> -->
+
+    - <p align="justify"><strong>04.1.3.4)**There Are Different Rule Of Naming The Variable: </strong></p>
+   
+      - <p align="justify"><strong>04.1.3.4.1)**You Must Not Start The Variable Name By Any Numbers...</strong></p>
+     
+      - <p align="justify"><strong>04.1.3.4.2)**You Must Not Use Any Special Characters , Or Symbols Else Under Sccoer (_) , Or Dollar Sign ($)...</strong></p>
+     
+      - <p align="justify"><strong>04.1.3.4.3)**You Must Not Use A Reserved Words Like public , class , static , System , Scanner , And More From The Java Programming Language As A Variable Name...</strong></p>
+     
+      - <p align="justify"><strong>04.1.3.4.4)**You Can Use Any Numbers In Between , Or At The End Of The Variable Name...</strong></p>
+     
 <div align="center">
   <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernBackendFeaturesWithJavaSpringBoot/blob/main/JavaProgrammingLanguage/IntroductionToJavaProgrammingLanguage/Class%204/AcceptingDifferentInputsWithDifferentDataTypesFromUsers/4-AcceptingInputsWithDifferentDataTypesFromTheUser/DeclarationAndIntilizationVariable.png" width="700" />
 </div>
