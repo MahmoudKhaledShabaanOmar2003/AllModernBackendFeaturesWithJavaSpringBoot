@@ -77,14 +77,14 @@
       <td>2 + 3 * 5</td>
       <td>Step 1: 3 * 5 = 15...</td>
       <td>Equation Be: 2 + 5...</td>
-      <td>Step 2: 2 + 15 = 17...</td>
+      <td colspan="2">Step 2: 2 + 15 = 17...</td>
       <td colspan="2">The Final Result Is = 17...</td>
     </tr>
     <tr>
       <td>(2 + 3) * 5</td>
       <td>Step 1: (2 + 3) = 5...</td>
       <td>Equation Be: (5) * 5...</td>
-      <td>Step 2: (5) * 5 = 25...</td>
+      <td colspan="2">Step 2: (5) * 5 = 25...</td>
       <td colspan="2">The Final Result Is = 25...</td>
     </tr>
     <tr>
