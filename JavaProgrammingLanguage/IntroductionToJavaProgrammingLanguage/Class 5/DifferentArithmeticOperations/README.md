@@ -87,7 +87,7 @@
       <td>Step 2: (5) * 5 = 25...</td>
       <td>The Final Result Is = 25...</td>
     </tr>
-    <tr>
+    <!-- <tr>
       <td>2 * 5 * 5 + 3 * 5 + 7</td>
       <td>Step 1: 2 * 5 = 10...</td>
       <td>Equation Be: 10 * 5 + 3 * 5 + 7</td>
@@ -99,6 +99,6 @@
       <td>Equation Be: 65 + 7</td>
       <td>Step 5: 65 + 7 = 72...</td>
       <td>The Final Result Is = 72...</td>
-    </tr>
+    </tr> -->
   </tbody>
 </table>
