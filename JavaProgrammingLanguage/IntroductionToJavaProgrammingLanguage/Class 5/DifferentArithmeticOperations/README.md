@@ -81,14 +81,20 @@
       <td>The Final Result Is = 17...</td>
     </tr>
     <tr>
-      <td>(2 + 3) * 5</td>
+      <td colspan="4">(2 + 3) * 5</td>
       <td>Step 1: (2 + 3) = 5...</td>
       <td>Equation Be: (5) * 5...</td>
       <td>Step 2: (5) * 5 = 25...</td>
       <td>The Final Result Is = 25...</td>
     </tr>
     <tr>
-      <td></td>
+      <td colspan="2">1 + (2 * (3 + 4))</td>
+      <td>Step 1: (3 + 4) = 7...</td>
+      <td>Equation Be: 1 + (2 * 7)...</td>
+      <td>Step 2: (2 * (7)) = 14...</td>
+      <td>Equation Be: 1 + (14)...</td>
+      <td>Step 3: 1 + 14 = 15...</td>
+      <td>The Final Result Is = 15...</td>
     </tr>
     
   </tbody>
