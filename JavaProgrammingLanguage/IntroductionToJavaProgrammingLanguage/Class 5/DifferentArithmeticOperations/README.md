@@ -74,27 +74,27 @@
 <table>
   <tbody>
     <tr>
-      <td colspan="3">2 + 3 * 5</td>
+      <td>2 + 3 * 5</td>
       <td>Step 1: 3 * 5 = 15...</td>
       <td>Equation Be: 2 + 5...</td>
       <td colspan="2">Step 2: 2 + 15 = 17...</td>
       <td colspan="2">The Final Result Is = 17...</td>
     </tr>
     <tr>
-      <td colspan="3">(2 + 3) * 5</td>
+      <td>(2 + 3) * 5</td>
       <td>Step 1: (2 + 3) = 5...</td>
       <td>Equation Be: (5) * 5...</td>
       <td colspan="2">Step 2: (5) * 5 = 25...</td>
       <td colspan="2">The Final Result Is = 25...</td>
     </tr>
     <tr>
-      <td colspan="3">1 + (2 * (3 + 4))</td>
-      <td>Step 1: <br />(3 + 4) = 7...</td>
-      <td>Equation Be: <br />1 + (2 * 7)...</td>
-      <td>Step 2: <br />(2 * (7)) = 14...</td>
-      <td>Equation Be: <br />1 + (14)...</td>
-      <td>Step 3: <br />1 + 14 = 15...</td>
-      <td>The Final Result Is = 15...</td>
+      <td>1+(2*(3+4))</td>
+      <td>Step 1: <br />(3+4)=7</td>
+      <td>Equation Be: <br />1+(2*7)</td>
+      <td>Step 2: <br />(2*(7))=14</td>
+      <td>Equation Be: <br />1+(14)</td>
+      <td>Step 3: <br />1+14=15</td>
+      <td>The Final Result Is = 15</td>
     </tr>
     
   </tbody>
