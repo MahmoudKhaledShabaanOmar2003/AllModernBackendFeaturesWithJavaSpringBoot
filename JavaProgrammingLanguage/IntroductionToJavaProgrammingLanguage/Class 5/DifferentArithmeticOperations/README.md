@@ -85,7 +85,7 @@
       <td>Step 1: (2 + 3) = 5...</td>
       <td>Equation Be: (5) * 5...</td>
       <td>Step 2: (5) * 5 = 25...</td>
-      <td>The Final Result Is = 25...</td>
+      <td colspan="2">The Final Result Is = 25...</td>
     </tr>
     <tr>
       <td colspan="4">1 + (2 * (3 + 4))</td>
